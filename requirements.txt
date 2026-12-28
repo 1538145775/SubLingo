@@ -1,0 +1,6 @@
+# 运行时依赖（源码运行）
+# faster-whisper 会自动带上 ctranslate2 / onnxruntime / tokenizers / huggingface_hub
+faster-whisper>=1.2.0
+
+# 仅打包便携版 exe 时需要
+pyinstaller>=6.0

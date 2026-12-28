@@ -1,0 +1,37 @@
+# ===== 运行期资源（体积大，按 README 说明自行准备）=====
+models/
+tools/
+cuda_stub/
+dist/
+build/
+
+# ===== 本地配置（可能含 API Key，不要提交）=====
+settings.json
+
+# ===== 视频素材与生成的字幕 =====
+video/
+*.mp4
+*.mkv
+*.mov
+*.avi
+*.flv
+*.ts
+*.wav
+*.srt
+*.ass
+*.log
+
+# ===== Python / PyInstaller =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# ===== 编辑器与系统 =====
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
