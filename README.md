@@ -29,9 +29,20 @@ flowchart LR
 
 ### 方式一：便携版（目标机器无需 Python）
 
-1. 从 [Releases](../../releases) 下载 `视频字幕工具-便携版.zip` 解压
-2. 双击 `视频字幕工具.exe`
+1. 下载 **[SubLingo-v1.0.0-portable-win64.zip](https://github.com/1538145775/SubLingo/releases/download/v1.0.0/SubLingo-v1.0.0-portable-win64.zip)**（178 MB，内置 Python 运行时 + FFmpeg），
+   或到 [Releases](https://github.com/1538145775/SubLingo/releases) 看全部版本
+2. 解压后双击 `视频字幕工具.exe`——整个文件夹一起移动，别只拷 exe
 3. 填翻译服务地址（和 Key，如果用云端），选视频，开始
+
+可选完整性校验：
+
+```text
+SHA256  C3FA6972B5A20CF69BC9962E657F039B67ECB314F616C89793B5769223116F2B
+```
+
+```powershell
+Get-FileHash .\SubLingo-v1.0.0-portable-win64.zip -Algorithm SHA256
+```
 
 ### 方式二：源码运行
 
